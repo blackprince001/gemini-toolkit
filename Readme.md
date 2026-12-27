@@ -108,3 +108,7 @@ See the `examples/` directory in the package for complete usage examples.
 ---
 
 This documentation covers just what you need to get started. For advanced usage, refer to the source code and Google's Gemini API documentation.
+
+## Licence
+
+[MIT](LICENSE). Use it for anything, and keep the copyright line.
